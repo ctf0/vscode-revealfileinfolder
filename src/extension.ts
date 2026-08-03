@@ -17,12 +17,6 @@ export function activate(context: vscode.ExtensionContext) {
             setContext(true)
         }
     })
-
-    context.subscriptions.push(
-        vscode.commands.registerCommand('extension.revealFileInFolder', () => {
-            vscode.commands.executeCommand('revealFileInOS')
-        }),
-    )
 }
 
 function isAFile({document}: any) {
